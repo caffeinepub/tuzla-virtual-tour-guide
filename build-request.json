@@ -1,0 +1,39 @@
+{
+  "kind": "build_request",
+  "title": "Style the selected welcome headline (h1) with Comic Sans and blue text",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Update the welcome headline <h1> in the ImageGallery view (DOM XPath: /html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/h1[1]) to render in Comic Sans and blue text while keeping the current font size/breakpoint sizing unchanged.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "yes Comic sans in blue",
+          "same size as it is now,",
+          "blue color fonts in Comic Sans"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Only the specified <h1> element’s styling changes; no global typography changes are introduced.",
+        "The <h1> keeps its existing size classes/responsive sizing (e.g., text-4xl / md:text-5xl / lg:text-6xl remain unchanged).",
+        "The <h1> displays in a Comic Sans family (e.g., \"Comic Sans MS\" with sensible fallbacks) and the text color is blue.",
+        "The previous black text styling on that <h1> is replaced/overridden so the rendered headline appears blue."
+      ]
+    }
+  ],
+  "constraints": [
+    "Apply the styling change ONLY to the selected <h1> element identified by XPath; do not change other headings or global CSS typography rules."
+  ],
+  "nonGoals": [
+    "Changing any backend behavior or data (e.g., welcome headline fetching/localization).",
+    "Changing the layout, alignment, spacing, animation behavior, or image gallery content."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "New project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-update-the-welcome-headline-h1-in-the-imagegallery-view-dom-xpath-html-1-body-1-div-1-div-1-main-1-div-1-div-1-h1-1-to-render-in-comic-sans-and-blue-text-while-keeping-the-current-font-size-breakpoint-sizing-unchanged",
+      "title": "Update the welcome headline <h1> in the ImageGallery view (DOM XPath: /html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/h1[1]) to render in Comic Sans and blue text while keeping the current font size/breakpoint sizing unchanged.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Style the selected h1 text to use Comic Sans font in blue while keeping the current size unchanged",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Style the selected welcome headline (h1) with Comic Sans and blue text",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

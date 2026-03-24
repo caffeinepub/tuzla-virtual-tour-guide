@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* White background for all modes */
+    --background: oklch(100% 0 0);
+    --foreground: oklch(55% 0.18 240);
+    --card: oklch(100% 0 0);
+    --card-foreground: oklch(55% 0.18 240);
+    --popover: oklch(100% 0 0);
+    --popover-foreground: oklch(55% 0.18 240);
+    --primary: oklch(55% 0.15 200);
+    --primary-foreground: oklch(98% 0.01 200);
+    --secondary: oklch(75% 0.08 180);
+    --secondary-foreground: oklch(55% 0.18 240);
+    --muted: oklch(96% 0.01 200);
+    --muted-foreground: oklch(55% 0.18 240);
+    --accent: oklch(70% 0.12 190);
+    --accent-foreground: oklch(55% 0.18 240);
+    --destructive: oklch(55% 0.20 25);
+    --destructive-foreground: oklch(98% 0.01 200);
+    --border: oklch(55% 0.18 240);
+    --input: oklch(55% 0.18 240);
+    --ring: oklch(55% 0.18 240);
+    --radius: 0.5rem;
+    
+    /* Internet Computer brand colors */
+    --icp-blue: oklch(55% 0.18 240);
+    --icp-purple: oklch(50% 0.15 280);
+    --icp-pink: oklch(60% 0.20 340);
+    --icp-orange: oklch(65% 0.18 40);
+  }
+
+  .dark {
+    /* White background for dark mode too */
+    --background: oklch(100% 0 0);
+    --foreground: oklch(55% 0.18 240);
+    --card: oklch(100% 0 0);
+    --card-foreground: oklch(55% 0.18 240);
+    --popover: oklch(100% 0 0);
+    --popover-foreground: oklch(55% 0.18 240);
+    --primary: oklch(55% 0.15 200);
+    --primary-foreground: oklch(98% 0.01 200);
+    --secondary: oklch(75% 0.08 180);
+    --secondary-foreground: oklch(55% 0.18 240);
+    --muted: oklch(96% 0.01 200);
+    --muted-foreground: oklch(55% 0.18 240);
+    --accent: oklch(70% 0.12 190);
+    --accent-foreground: oklch(55% 0.18 240);
+    --destructive: oklch(55% 0.20 25);
+    --destructive-foreground: oklch(98% 0.01 200);
+    --border: oklch(55% 0.18 240);
+    --input: oklch(55% 0.18 240);
+    --ring: oklch(55% 0.18 240);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-white text-foreground;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    color: oklch(55% 0.18 240);
+  }
+  
+  p, span, div, li, td, th, label, button {
+    color: oklch(55% 0.18 240);
+  }
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: oklch(96% 0.01 200);
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(55% 0.18 240);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(70% 0.12 190);
+}
+
+/* Animation utilities for gallery and accommodation images */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gallery-image.animate-in,
+.accommodation-image.animate-in,
+.hotel-image.animate-in {
+  animation: fadeInUp 0.7s ease-out forwards;
+}
+
+/* Ensure images remain visible after animation */
+.gallery-image,
+.accommodation-image,
+.hotel-image {
+  will-change: opacity, transform;
+}
+
+.gallery-image.animate-in,
+.accommodation-image.animate-in,
+.hotel-image.animate-in {
+  opacity: 1 !important;
+}
+
+/* Markdown content styling */
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  color: oklch(55% 0.18 240);
+}
+
+.markdown-content p,
+.markdown-content li,
+.markdown-content strong,
+.markdown-content em {
+  color: oklch(55% 0.18 240);
+}
+
+.markdown-content a {
+  color: oklch(55% 0.18 240);
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 1.5rem;
+}
+
+/* Style external SDK divider elements as blue lines */
+.hebe3w,
+.e0gejz- {
+  background-color: oklch(55% 0.18 240) !important;
+  height: 2px !important;
+  border: none !important;
+  margin: 1rem 0 !important;
+}
+
+/* Style external SDK login button with white background and blue text */
+.q9fa76 {
+  background-color: white !important;
+  color: oklch(55% 0.18 240) !important;
+  border: 2px solid oklch(55% 0.18 240) !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.q9fa76:hover {
+  background-color: oklch(55% 0.18 240) !important;
+  color: white !important;
+}
+
+/* Language switcher styling - targeting dropdown menu items */
+[role="menuitem"] {
+  font-family: 'Poppins', sans-serif !important;
+}

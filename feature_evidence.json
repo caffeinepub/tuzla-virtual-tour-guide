@@ -1,0 +1,28 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-welcome-headline-h1-in-the-imagegallery-view-dom-xpath-html-1-body-1-div-1-div-1-main-1-div-1-div-1-h1-1-to-render-in-comic-sans-and-blue-text-while-keeping-the-current-font-size-breakpoint-sizing-unchanged",
+      "featureTitle": "Update the welcome headline <h1> in the ImageGallery view (DOM XPath: /html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/h1[1]) to render in Comic Sans and blue text while keeping the current font size/breakpoint sizing unchanged.",
+      "files": [
+        "frontend/src/components/ImageGallery.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "camera@1.0.0",
+        "qr-code@1.0.0",
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "http-outcalls@3.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Comic Sans + blue styling for ImageGallery welcome headline",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Style the ImageGallery welcome <h1> to use a Comic Sans font family and blue text while preserving existing responsive sizing classes.",
+      "acceptanceCriteria": [
+        "Only the specified <h1> element’s styling changes; no global typography changes are introduced.",
+        "The <h1> keeps its existing size classes/responsive sizing (e.g., text-4xl / md:text-5xl / lg:text-6xl remain unchanged).",
+        "The <h1> displays in a Comic Sans family (e.g., \"Comic Sans MS\" with sensible fallbacks) and the text color is blue.",
+        "The previous black text styling on that <h1> is replaced/overridden so the rendered headline appears blue."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ImageGallery.tsx",
+          "operation": "modify",
+          "description": "Update only the welcome headline <h1> in ImageGallery to (1) keep the existing responsive text size classes unchanged, (2) replace/override the current text color class (text-black) with a blue text class, and (3) add a Comic Sans font-family override scoped to this element (e.g., via inline style or a locally-scoped class) with sensible fallbacks; do not modify global CSS typography rules."
+        }
+      ]
+    }
+  ]
+}
